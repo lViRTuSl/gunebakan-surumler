@@ -1,10 +1,10 @@
 {
-  "version": "0.8.19",
-  "notes": "- Otomatik güncelleme artık yeni sürümü **GitHub**'daki GüneBakan sürüm deposundan alıyor\n  (github.com/lViRTuSl/gunebakan-surumler). İndirilen dosya SHA-256 ile doğrulanıyor; değiştirilmiş ya da yarım\n  inmiş bir dosya kurulmuyor. GitHub'a ulaşılamazsa eskisi gibi Google Drive klasörüne bakılıyor.",
+  "version": "0.8.20",
+  "notes": "- Google Drive klasöründen güncelleme kaldırıldı; yeni sürümler yalnızca GitHub sürüm deposundan\n  (github.com/lViRTuSl/gunebakan-surumler) alınıyor ve SHA-256 ile doğrulanıyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.19.apk",
-    "size": 52790400,
-    "sha256": "9a98a71bb8716b0f777f18d79c1d33d107b557925137607a625b1bf791e9bf9d",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.19.apk"
+    "name": "GuneBakan-v0.8.20.apk",
+    "size": 52774044,
+    "sha256": "19c6cf4b2e58d33bfd52c5f0b48a60680a4740c6404d7972bb0bd92a7d244256",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.20.apk"
   }
 }
