@@ -1,10 +1,10 @@
 {
-  "version": "0.8.22",
-  "notes": "- Programın iç adları ve klasörleri eski \"SolarMon\" adından **GüneBakan**'a çevrildi. Görünüş ve davranış değişmedi.\n- Veriler ilk açılışta yeni klasöre / dosya adına kendiliğinden taşınır (Android `gunebakan`, Linux `~/.gunebakan`,\n  veritabanı `gunebakan.db`). Taşıma yapılamazsa eski konum kullanılmaya devam eder; veri kaybı olmaz.",
+  "version": "0.8.23",
+  "notes": "- Parola değiştirme ekranında **yeni parola boş bırakılırsa** (mevcut parola doğru girildiğinde, onay sorularak)\n  ana parola koruması kaldırılıyor. Windows ve Android. Daha sonra yeniden parola belirlenebilir.",
   "apk": {
-    "name": "GuneBakan-v0.8.22.apk",
+    "name": "GuneBakan-v0.8.23.apk",
     "size": 53211115,
-    "sha256": "ad91eb94e34cbed72afbf5bdb55f90bdff9c88cfb8f95b58dc4937d624cd5975",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.22.apk"
+    "sha256": "9c26b7f878a99cec55bf7c479de9b164ce0065b3cae12d4d18d633922668ba0c",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.23.apk"
   }
 }
