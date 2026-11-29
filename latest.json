@@ -1,10 +1,10 @@
 {
-  "version": "0.8.21",
-  "notes": "- **Yeni imza anahtarı (anahtar döndürme).** Android 9 ve üstünde uygulama artık yeni anahtarla doğrulanıyor;\n  eski anahtarla imzalanmış bir dosya bu cihazlarda güncelleme olarak kurulamıyor. Android 8 cihazlar eskisi gibi\n  güncellenmeye devam ediyor. Ayarlar ve veriler korunur; kaldırıp kurmak gerekmez.\n- Güncellemeler yalnızca SHA-256 doğrulama bilgisi varsa indiriliyor; Windows güncellemesinde geçici dosya adı\n  tahmin edilemez.\n- Uygulama kapanırken arka plan işlerinin kapanmış veritabanına yazmaya çalışması giderildi.\n- Ana parola özeti daha güçlü (600 000 tur; eski parola ilk doğru girişte yükseltilir). Hatalı deneme bekleme\n  süresi uygulama yeniden başlatılınca sıfırlanmıyor.\n- Köprüde hatalı geçmiş isteği artık 400 hatası veriyor; iç hatalar arayüze değil hata günlüğüne yazılıyor.\n- Veri klasörü (Linux / Android) yalnızca sahibinin okuyabileceği izinle oluşturuluyor.",
+  "version": "0.8.22",
+  "notes": "- Programın iç adları ve klasörleri eski \"SolarMon\" adından **GüneBakan**'a çevrildi. Görünüş ve davranış değişmedi.\n- Veriler ilk açılışta yeni klasöre / dosya adına kendiliğinden taşınır (Android `gunebakan`, Linux `~/.gunebakan`,\n  veritabanı `gunebakan.db`). Taşıma yapılamazsa eski konum kullanılmaya devam eder; veri kaybı olmaz.",
   "apk": {
-    "name": "GuneBakan-v0.8.21.apk",
+    "name": "GuneBakan-v0.8.22.apk",
     "size": 53211115,
-    "sha256": "26b2b084912af55e980ea71adf8d34106b756b79a0e57a1371944a2392544ef7",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.21.apk"
+    "sha256": "ad91eb94e34cbed72afbf5bdb55f90bdff9c88cfb8f95b58dc4937d624cd5975",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.22.apk"
   }
 }
