@@ -1,10 +1,10 @@
 {
-  "version": "0.8.20",
-  "notes": "- Google Drive klasöründen güncelleme kaldırıldı; yeni sürümler yalnızca GitHub sürüm deposundan\n  (github.com/lViRTuSl/gunebakan-surumler) alınıyor ve SHA-256 ile doğrulanıyor.",
+  "version": "0.8.21",
+  "notes": "- **Yeni imza anahtarı (anahtar döndürme).** Android 9 ve üstünde uygulama artık yeni anahtarla doğrulanıyor;\n  eski anahtarla imzalanmış bir dosya bu cihazlarda güncelleme olarak kurulamıyor. Android 8 cihazlar eskisi gibi\n  güncellenmeye devam ediyor. Ayarlar ve veriler korunur; kaldırıp kurmak gerekmez.\n- Güncellemeler yalnızca SHA-256 doğrulama bilgisi varsa indiriliyor; Windows güncellemesinde geçici dosya adı\n  tahmin edilemez.\n- Uygulama kapanırken arka plan işlerinin kapanmış veritabanına yazmaya çalışması giderildi.\n- Ana parola özeti daha güçlü (600 000 tur; eski parola ilk doğru girişte yükseltilir). Hatalı deneme bekleme\n  süresi uygulama yeniden başlatılınca sıfırlanmıyor.\n- Köprüde hatalı geçmiş isteği artık 400 hatası veriyor; iç hatalar arayüze değil hata günlüğüne yazılıyor.\n- Veri klasörü (Linux / Android) yalnızca sahibinin okuyabileceği izinle oluşturuluyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.20.apk",
-    "size": 52774044,
-    "sha256": "19c6cf4b2e58d33bfd52c5f0b48a60680a4740c6404d7972bb0bd92a7d244256",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.20.apk"
+    "name": "GuneBakan-v0.8.21.apk",
+    "size": 53211115,
+    "sha256": "26b2b084912af55e980ea71adf8d34106b756b79a0e57a1371944a2392544ef7",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.21.apk"
   }
 }
