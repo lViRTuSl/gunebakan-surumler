@@ -1,10 +1,10 @@
 {
-  "version": "0.8.24",
-  "notes": "- **Ayarlar → Buluttan geçmiş aktar** çalışırken başka sayfaya (ör. Panel) geçince çıkan hata giderildi. Aktarım arka\n  planda sürer; bitince bildirim çıkar.\n- Bulut hesabı tanımlıysa, uygulama günlerce açık kalsa da (Android arka plan) geçmiş penceresindeki eksik günler\n  açılıştakine ek olarak **6 saatte bir** buluttan tamamlanıyor; günlük toplamlar, istatistikler ve gece / gündüz\n  tüketimi yeniden hesaplanıyor. Bugünün boşlukları eskisi gibi 15 dakikada bir tamamlanıyor.",
+  "version": "0.8.25",
+  "notes": "- **Ayarlar → Google Drive yedeği**: tüm ayarlar ve ölçüm veritabanı kendi Google Drive'ınıza yedeklenir. Otomatik\n  günde bir kez (küçük bildirimle), ayrıca **Şimdi yedekle** ve **Geri yükle**.\n- Aynı Google hesabıyla Windows ve Android aynı yedekleri kullanır; yeni cihaza ya da başka platforma geçişte veriler\n  geri alınır. Geri yüklemede mevcut veriler önce yerel olarak saklanır, yerel ölçümler yedekle birleştirilir.\n- Uygulama yalnızca kendi oluşturduğu dosyalara erişir (`drive.file` izni).",
   "apk": {
-    "name": "GuneBakan-v0.8.24.apk",
-    "size": 53215211,
-    "sha256": "2330b2817df4c26b2d3ad9df06e4d1933cd6e3742882263f2bebd4a76b565a41",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.24.apk"
+    "name": "GuneBakan-v0.8.25.apk",
+    "size": 53231595,
+    "sha256": "5d08fb259ab7183e404b0cd069922a858634b97e885e8bf0c1a985a2e0d98e71",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.25.apk"
   }
 }
