@@ -1,10 +1,10 @@
 {
-  "version": "0.8.23",
-  "notes": "- Parola değiştirme ekranında **yeni parola boş bırakılırsa** (mevcut parola doğru girildiğinde, onay sorularak)\n  ana parola koruması kaldırılıyor. Windows ve Android. Daha sonra yeniden parola belirlenebilir.",
+  "version": "0.8.24",
+  "notes": "- **Ayarlar → Buluttan geçmiş aktar** çalışırken başka sayfaya (ör. Panel) geçince çıkan hata giderildi. Aktarım arka\n  planda sürer; bitince bildirim çıkar.\n- Bulut hesabı tanımlıysa, uygulama günlerce açık kalsa da (Android arka plan) geçmiş penceresindeki eksik günler\n  açılıştakine ek olarak **6 saatte bir** buluttan tamamlanıyor; günlük toplamlar, istatistikler ve gece / gündüz\n  tüketimi yeniden hesaplanıyor. Bugünün boşlukları eskisi gibi 15 dakikada bir tamamlanıyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.23.apk",
-    "size": 53211115,
-    "sha256": "9c26b7f878a99cec55bf7c479de9b164ce0065b3cae12d4d18d633922668ba0c",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.23.apk"
+    "name": "GuneBakan-v0.8.24.apk",
+    "size": 53215211,
+    "sha256": "2330b2817df4c26b2d3ad9df06e4d1933cd6e3742882263f2bebd4a76b565a41",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.24.apk"
   }
 }
