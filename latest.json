@@ -1,10 +1,10 @@
 {
-  "version": "0.8.25",
-  "notes": "- **Ayarlar → Google Drive yedeği**: tüm ayarlar ve ölçüm veritabanı kendi Google Drive'ınıza yedeklenir. Otomatik\n  günde bir kez (küçük bildirimle), ayrıca **Şimdi yedekle** ve **Geri yükle**.\n- Aynı Google hesabıyla Windows ve Android aynı yedekleri kullanır; yeni cihaza ya da başka platforma geçişte veriler\n  geri alınır. Geri yüklemede mevcut veriler önce yerel olarak saklanır, yerel ölçümler yedekle birleştirilir.\n- Uygulama yalnızca kendi oluşturduğu dosyalara erişir (`drive.file` izni).",
+  "version": "0.8.26",
+  "notes": "- Kullanma kılavuzu baştan yazıldı: adım adım, sade ve şık bir el kitabı düzeninde. İleri düzey konular kitabın sonundaki eklerde.\n- Sürüm notları sadeleştirildi.\n- Google Drive bağlantısı kolaylaştı: giriş kodu kendiliğinden kopyalanıyor, sayfaya yapıştırmanız yeterli.",
   "apk": {
-    "name": "GuneBakan-v0.8.25.apk",
-    "size": 53231595,
-    "sha256": "5d08fb259ab7183e404b0cd069922a858634b97e885e8bf0c1a985a2e0d98e71",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.25.apk"
+    "name": "GuneBakan-v0.8.26.apk",
+    "size": 53215211,
+    "sha256": "a94cf5f69fd39c888f9a344818e053c6c3aa8dcaeb07457b67150398e50d4349",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.26.apk"
   }
 }
