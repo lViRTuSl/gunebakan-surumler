@@ -1,16 +1,10 @@
 {
-  "version": "0.8.29",
-  "notes": "- Windows'ta Google Drive bağlantısı, izin verildikten hemen sonra kendiliğinden tamamlanıyor.\n- Windows uygulaması artık kendini otomatik güncelliyor. Ayarlar → Hakkında → **Güncellemeyi denetle** ile dilediğiniz an kontrol edebilirsiniz.",
+  "version": "0.8.30",
+  "notes": "- Windows'ta Google Drive'dan geri yükleme sonrası uygulama kendiliğinden yeniden açılıyor.\n- Başka bir cihazın yedeği yüklendiğinde bu bilgisayara özel görünüm ayarları korunuyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.29.apk",
+    "name": "GuneBakan-v0.8.30.apk",
     "size": 31023083,
-    "sha256": "0a61e29bd064fc5647e80bd8882ed6b74f31b8949232e730130ac79deb0b02be",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.29.apk"
-  },
-  "exe": {
-    "name": "GuneBakan-v0.8.29.exe",
-    "size": 60422592,
-    "sha256": "a7640d4cf53b02e233ae3047e49b584375c259023c9c1ba22052e4c8a60536f5",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.29.exe"
+    "sha256": "62ea7c3794f59096ac3aa7799c0be6944f2321ce622cef4897ce1c2ee3809f4b",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.30.apk"
   }
 }
