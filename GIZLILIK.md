@@ -5,7 +5,14 @@ Yürürlük: 2 Aralık 2026 · Yayıncı: ViRTuS
 ## Türkçe
 
 GüneBakan, güneş enerjisi sisteminizi izleyen bir uygulamadır. Ölçümleriniz ve ayarlarınız cihazınızda saklanır.
-ViRTuS'a veya üçüncü taraflara veri gönderilmez; reklam, analiz veya izleme aracı yoktur.
+Reklam aracı yoktur. Kişisel verileriniz ViRTuS'a veya üçüncü taraflara gönderilmez.
+
+**Anonim kullanım istatistiği:** Uygulamayı geliştirmek için 3 saatte bir, geliştiricinin gizli bir Google
+E-Tablosuna anonim bir kayıt gönderilir: rastgele kurulum kimliği, uygulama sürümü, platform, işletim sistemi sürümü,
+cihaz modeli, ekran boyutu, bağlantı türü, akü sistemi gerilimi ve kapasitesi, panel gücü, açık olan özellikler ve
+kural sayısı, uygulamanın açık kaldığı süre, veritabanı boyutu, son 24 saatteki uyarı/hata sayısı. Parolalar, kullanıcı
+adları, e-posta adresleri, seri numaraları, cihaz/bilgisayar adı, IP adresi, konum ve ölçüm değerleri **asla**
+gönderilmez veya kaydedilmez. Bu gönderim Ayarlar → Hakkında → "Anonim kullanım istatistiği gönder" ile kapatılabilir.
 
 Uygulama yalnızca sizin seçtiğiniz bağlantıları kullanır: inverteriniz (USB / Wi-Fi), inverter üreticisinin bulut
 hesabınız (SmartESS / WatchPower), isterseniz MQTT sunucunuz ve Google Drive.
@@ -21,7 +28,14 @@ yedek dosyalarını Drive'ınızdan silebilirsiniz.
 ## English
 
 GüneBakan monitors your home solar energy system. Your measurements and settings are stored on your device. No data
-is sent to ViRTuS or third parties; there is no advertising, analytics or tracking.
+personal data is sent to ViRTuS or third parties; there is no advertising.
+
+**Anonymous usage statistics:** to improve the app, every 3 hours an anonymous record is sent to the developer's
+private Google Sheet: random installation ID, app version, platform, OS version, device model, screen size, connection
+type, battery system voltage and capacity, PV size, enabled features and rule count, uptime, database size and the
+number of warnings/errors in the last 24 hours. Passwords, user names, e-mail addresses, serial numbers, device/computer
+name, IP address, location and measurement values are **never** sent or stored. This can be turned off in
+Settings → About → "Send anonymous usage statistics".
 
 **Google Drive backup.** If you choose "connect Google account", the app requests Google's `drive.file` permission,
 which only gives access to files the app itself creates. Backups of your settings and measurement history are written

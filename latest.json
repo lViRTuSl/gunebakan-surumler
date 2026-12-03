@@ -1,10 +1,10 @@
 {
-  "version": "0.8.31",
-  "notes": "- Windows uygulaması güncellendikten ve yedekten geri yüklendikten sonra kendiliğinden yeniden açılıyor.\n- Yeni sürümler yayınlandığı anda fark ediliyor.",
+  "version": "0.8.32",
+  "notes": "- Uygulamayı daha iyi geliştirebilmemiz için 3 saatte bir anonim kullanım istatistiği gönderiliyor: sürüm, cihaz modeli, bağlantı türü, açık olan özellikler ve hata sayıları. Parolalar, kullanıcı adları, seri numaraları, konum ve ölçüm değerleri asla gönderilmiyor.\n- Dilediğiniz an Ayarlar → Hakkında'dan kapatabilirsiniz.",
   "apk": {
-    "name": "GuneBakan-v0.8.31.apk",
-    "size": 31027179,
-    "sha256": "31e5eb7b469a2cda2851d7fec2b3a56e9d17b4c98f1bada208c9258a4397e6e5",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.31.apk"
+    "name": "GuneBakan-v0.8.32.apk",
+    "size": 31031275,
+    "sha256": "4dac71fccf2b071e01247d548b2394940a599be4f6491fa963afb621f3ecc2b7",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.32.apk"
   }
 }
