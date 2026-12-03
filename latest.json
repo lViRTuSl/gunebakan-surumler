@@ -1,10 +1,10 @@
 {
-  "version": "0.8.27",
-  "notes": "- Android uygulamasının indirme boyutu yaklaşık %40 küçüldü; güncellemeler daha hızlı iniyor.",
+  "version": "0.8.28",
+  "notes": "- Panel kartlarındaki bilgiler, telefonun yazı boyutu büyük olsa bile kartlara tam sığıyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.27.apk",
+    "name": "GuneBakan-v0.8.28.apk",
     "size": 31023083,
-    "sha256": "4ca6ea8b0bd4a7807f25458e8c6937d89616c51e3ae3586679d2dd5a29d65e09",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.27.apk"
+    "sha256": "6202bad8af52686283efc5b1382445b3b63496631fc8d6ef6a5abd943894a997",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.28.apk"
   }
 }
