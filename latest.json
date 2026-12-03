@@ -6,5 +6,11 @@
     "size": 31023083,
     "sha256": "6202bad8af52686283efc5b1382445b3b63496631fc8d6ef6a5abd943894a997",
     "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.28.apk"
+  },
+  "exe": {
+    "name": "GuneBakan-v0.8.28.exe",
+    "size": 60423136,
+    "sha256": "5663dc5f1e5b65b34a95a5b7e461b6fd4afd7827aea0d1981a26644e8813f539",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.28.exe"
   }
 }
