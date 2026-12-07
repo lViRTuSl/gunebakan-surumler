@@ -1,16 +1,10 @@
 {
-  "version": "0.8.32",
-  "notes": "- Uygulamayı daha iyi geliştirebilmemiz için 3 saatte bir anonim kullanım istatistiği gönderiliyor: sürüm, cihaz modeli, bağlantı türü, açık olan özellikler ve hata sayıları. Parolalar, kullanıcı adları, seri numaraları, konum ve ölçüm değerleri asla gönderilmiyor.\n- Dilediğiniz an Ayarlar → Hakkında'dan kapatabilirsiniz.",
+  "version": "0.8.33",
+  "notes": "- Android'de buluttan geçmiş aktarımı sürerken başka sayfaya geçildiğinde çıkan hata giderildi.\n- Windows uygulaması güncellendikten sonra kendiliğinden yeniden açılıyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.32.apk",
-    "size": 31031275,
-    "sha256": "4dac71fccf2b071e01247d548b2394940a599be4f6491fa963afb621f3ecc2b7",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.32.apk"
-  },
-  "exe": {
-    "name": "GuneBakan-v0.8.32.exe",
-    "size": 60432227,
-    "sha256": "3b4c0eb40790a741b1a50f96a3c2219c9f6373563b829a8858f840dc2c21f67e",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.32.exe"
+    "name": "GuneBakan-v0.8.33.apk",
+    "size": 31035371,
+    "sha256": "3260e6f4ff30c5c2f4ae8fab9374614f2ef90dd8fbc2b9b51f390c8d444af0aa",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.33.apk"
   }
 }
