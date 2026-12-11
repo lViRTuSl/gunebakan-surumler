@@ -1,16 +1,10 @@
 {
-  "version": "0.8.33",
-  "notes": "- Android'de buluttan geçmiş aktarımı sürerken başka sayfaya geçildiğinde çıkan hata giderildi.\n- Windows uygulaması güncellendikten sonra kendiliğinden yeniden açılıyor.",
+  "version": "0.8.34",
+  "notes": "- Güncellemeden sonraki ilk açılışta yenilikler bir kez gösteriliyor.\n- Windows'ta fare tekerleği, üzerine tıklamadığınız ayarları değiştirmiyor; sayfayı kaydırıyor.\n- Ayarlarda yazdığınız sunucu, kullanıcı adı ve parola gibi bilgiler hata alsanız da sekme değiştirseniz de silinmiyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.33.apk",
-    "size": 31035371,
-    "sha256": "3260e6f4ff30c5c2f4ae8fab9374614f2ef90dd8fbc2b9b51f390c8d444af0aa",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.33.apk"
-  },
-  "exe": {
-    "name": "GuneBakan-v0.8.33.exe",
-    "size": 60432833,
-    "sha256": "fffb91eb35c32cb02c0a8e1d32038cebfa7b130e97467bb5e2195c3f678e2007",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.33.exe"
+    "name": "GuneBakan-v0.8.34.apk",
+    "size": 31039467,
+    "sha256": "e69153a2356ea0cd0017b3c15847bef7b833c8e3be785b45a216510ed17a7d39",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.34.apk"
   }
 }
