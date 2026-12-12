@@ -1,16 +1,10 @@
 {
-  "version": "0.8.34",
-  "notes": "- Güncellemeden sonraki ilk açılışta yenilikler bir kez gösteriliyor.\n- Windows'ta fare tekerleği, üzerine tıklamadığınız ayarları değiştirmiyor; sayfayı kaydırıyor.\n- Ayarlarda yazdığınız sunucu, kullanıcı adı ve parola gibi bilgiler hata alsanız da sekme değiştirseniz de silinmiyor.",
+  "version": "0.8.35",
+  "notes": "- Bulut sunucusu geçici olarak hata verdiğinde uygulama kendiliğinden yeniden deniyor.\n- Geçmiş aktarımında alınamayan günler aktarımı durdurmuyor; sonra kendiliğinden tamamlanıyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.34.apk",
+    "name": "GuneBakan-v0.8.35.apk",
     "size": 31039467,
-    "sha256": "e69153a2356ea0cd0017b3c15847bef7b833c8e3be785b45a216510ed17a7d39",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.34.apk"
-  },
-  "exe": {
-    "name": "GuneBakan-v0.8.34.exe",
-    "size": 60439446,
-    "sha256": "93e792d35c44e9bd3dfe77b1a7c9332606ceea132bf707bac4dc04a6896ab7d6",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.34.exe"
+    "sha256": "d6d04541a3a8b61d97297c127a544e85d6066a6fa8418de48b1caf2795e20828",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.35.apk"
   }
 }
