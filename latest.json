@@ -1,16 +1,16 @@
 {
-  "version": "0.8.36",
-  "notes": "- Akü şarj olurken, bu hızla kaç saat sonra dolacağı gösteriliyor.\n- Gece / gündüz tüketiminde aynı anda yalnızca süren dönem \"sürüyor\" olarak görünüyor; diğeri son tamamlanan dönemi gösteriyor.",
+  "version": "0.9.0",
+  "notes": "- Yeni **Akıllı ev** bölümü: Home Assistant, Tuya / Smart Life, Shelly, IKEA DIRIGERA ve IFTTT hesaplarınızı bağlayabilirsiniz.\n- Android'de Google Home hesabınızı bağlayıp Matter dahil cihazlarınızı kullanabilirsiniz.\n- Smart Life hesabı artık karekodla bağlanıyor; geliştirici hesabı açmanız gerekmiyor.\n- Yalnızca seçtiğiniz cihazlar ekleniyor; istediğiniz zaman yeniden tarayıp yenilerini ekleyebilirsiniz.\n- Kurallarda tüm markalar tek listede. Cihaz durumunu bildiriyorsa komutun yerine ulaştığı doğrulanıyor.\n- Her servisin bağlantı ekranında adım adım kısa bir kılavuz var.",
   "apk": {
-    "name": "GuneBakan-v0.8.36.apk",
-    "size": 31039467,
-    "sha256": "0fc057e14f073e47fa9a516bf9a9c06bab72b81da50450e6a8c706a90ad16f6c",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.36.apk"
+    "name": "GuneBakan-v0.9.0.apk",
+    "size": 40120251,
+    "sha256": "dfd2b3793229e725a550033224079a2a28b6aa113925da75c347833d9369efcb",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.0.apk"
   },
   "exe": {
-    "name": "GuneBakan-v0.8.36.exe",
-    "size": 57105930,
-    "sha256": "a6adfe1e38670893089de51af4ef3c7adb174eb863d6727781725b8f3c44376c",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.36.exe"
+    "name": "GuneBakan-v0.9.0.exe",
+    "size": 57267225,
+    "sha256": "c734ebc25dc5cbe8c24c56b09d9ab8637ee9f16e155520e68a73011cb1c39db4",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.0.exe"
   }
 }
