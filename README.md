@@ -1,13 +1,12 @@
 # GüneBakan sürümleri
 
-En son sürüm: **0.8.35** · ViRTuS
+En son sürüm: **0.8.36** · ViRTuS
 
-- [GuneBakan-v0.8.35.apk](GuneBakan-v0.8.35.apk) (31.0 MB)
-- [GuneBakan-v0.8.35.exe](GuneBakan-v0.8.35.exe) (60.4 MB)
+- [GuneBakan-v0.8.36.apk](GuneBakan-v0.8.36.apk) (31.0 MB)
 
 Uygulama yeni sürümü buradan kendisi bulur ve kurar (Ayarlar → Hakkında → Güncellemeyi denetle).
 
 ## Bu sürümdeki yenilikler
 
-- Bulut sunucusu geçici olarak hata verdiğinde uygulama kendiliğinden yeniden deniyor.
-- Geçmiş aktarımında alınamayan günler aktarımı durdurmuyor; sonra kendiliğinden tamamlanıyor.
+- Akü şarj olurken, bu hızla kaç saat sonra dolacağı gösteriliyor.
+- Gece / gündüz tüketiminde aynı anda yalnızca süren dönem "sürüyor" olarak görünüyor; diğeri son tamamlanan dönemi gösteriyor.

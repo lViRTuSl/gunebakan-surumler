@@ -1,16 +1,10 @@
 {
-  "version": "0.8.35",
-  "notes": "- Bulut sunucusu geçici olarak hata verdiğinde uygulama kendiliğinden yeniden deniyor.\n- Geçmiş aktarımında alınamayan günler aktarımı durdurmuyor; sonra kendiliğinden tamamlanıyor.",
+  "version": "0.8.36",
+  "notes": "- Akü şarj olurken, bu hızla kaç saat sonra dolacağı gösteriliyor.\n- Gece / gündüz tüketiminde aynı anda yalnızca süren dönem \"sürüyor\" olarak görünüyor; diğeri son tamamlanan dönemi gösteriyor.",
   "apk": {
-    "name": "GuneBakan-v0.8.35.apk",
+    "name": "GuneBakan-v0.8.36.apk",
     "size": 31039467,
-    "sha256": "d6d04541a3a8b61d97297c127a544e85d6066a6fa8418de48b1caf2795e20828",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.35.apk"
-  },
-  "exe": {
-    "name": "GuneBakan-v0.8.35.exe",
-    "size": 60441085,
-    "sha256": "7971726ada17d783bcd1455682b2e66fe13c6257916518de4afb6bf606e99e06",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.35.exe"
+    "sha256": "0fc057e14f073e47fa9a516bf9a9c06bab72b81da50450e6a8c706a90ad16f6c",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.8.36.apk"
   }
 }
