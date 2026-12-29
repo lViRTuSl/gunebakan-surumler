@@ -1,10 +1,10 @@
 {
-  "version": "0.9.1",
-  "notes": "- Android'de Google Home hesabı seçildiğinde uygulamanın kapanması giderildi.",
+  "version": "0.9.2",
+  "notes": "- Tuya'nın ileri düzey ayarları **Akıllı ev** bölümünün altına taşındı; mevcut Tuya ayarlarınız ve kurallarınız aynen çalışır.",
   "apk": {
-    "name": "GuneBakan-v0.9.1.apk",
+    "name": "GuneBakan-v0.9.2.apk",
     "size": 40148923,
-    "sha256": "f9db3d937e8e889d1d27ad441666c2273c75db6f2a39d8099e3826726070f127",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.1.apk"
+    "sha256": "aad4ee0e13649a9e7af97d9fdab5278377f66e624b886a73c581240efc8e92e9",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.2.apk"
   }
 }
