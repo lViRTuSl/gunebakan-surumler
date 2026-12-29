@@ -1,16 +1,10 @@
 {
-  "version": "0.9.0",
-  "notes": "- Yeni **Akıllı ev** bölümü: Home Assistant, Tuya / Smart Life, Shelly, IKEA DIRIGERA ve IFTTT hesaplarınızı bağlayabilirsiniz.\n- Android'de Google Home hesabınızı bağlayıp Matter dahil cihazlarınızı kullanabilirsiniz.\n- Smart Life hesabı artık karekodla bağlanıyor; geliştirici hesabı açmanız gerekmiyor.\n- Yalnızca seçtiğiniz cihazlar ekleniyor; istediğiniz zaman yeniden tarayıp yenilerini ekleyebilirsiniz.\n- Kurallarda tüm markalar tek listede. Cihaz durumunu bildiriyorsa komutun yerine ulaştığı doğrulanıyor.\n- Her servisin bağlantı ekranında adım adım kısa bir kılavuz var.",
+  "version": "0.9.1",
+  "notes": "- Android'de Google Home hesabı seçildiğinde uygulamanın kapanması giderildi.",
   "apk": {
-    "name": "GuneBakan-v0.9.0.apk",
-    "size": 40120251,
-    "sha256": "dfd2b3793229e725a550033224079a2a28b6aa113925da75c347833d9369efcb",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.0.apk"
-  },
-  "exe": {
-    "name": "GuneBakan-v0.9.0.exe",
-    "size": 57267225,
-    "sha256": "c734ebc25dc5cbe8c24c56b09d9ab8637ee9f16e155520e68a73011cb1c39db4",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.0.exe"
+    "name": "GuneBakan-v0.9.1.apk",
+    "size": 40148923,
+    "sha256": "f9db3d937e8e889d1d27ad441666c2273c75db6f2a39d8099e3826726070f127",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.1.apk"
   }
 }
