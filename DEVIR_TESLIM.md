@@ -12,9 +12,9 @@ Kurulu uygulamalar açılıştan yaklaşık 20 saniye sonra ve günde bir kez bu
 
 | Dosya | Sürüm / not |
 | --- | --- |
-| `latest.json` | 0.9.2, yalnız `apk` kaydı var |
+| `latest.json` | 0.9.2, `apk` ve `exe` kayıtları var |
 | `GuneBakan-v0.9.2.apk` | Android, yayında |
-| `GuneBakan-v0.9.0.exe` | Windows'un son exe'si. `latest.json`'da kaydı olmadığı için Windows uygulamaları şu an güncelleme görmez; 0.9.2 exe'si ayrı bir iş olarak hazırlanıyor |
+| `GuneBakan-v0.9.2.exe` | Windows, yayında |
 | `README.md` | Yayın betiği üretir, elle yazılmaz |
 | `GIZLILIK.md` | Gizlilik politikası (Türkçe + İngilizce), yürürlük 2026-12-02 |
 
@@ -43,7 +43,6 @@ APK her sürümde aynı anahtarlarla imzalanmalıdır (0.8.21'den beri v3 anahta
 
 ## 6. Bilinen sorunlar ve açık işler
 
-- Windows 0.9.2 exe'si eksik.
 - Uygulama kodunda eWeLink ve SmartThings için düşünülen dönüş sayfası (`baglan.html`) burada yayında değil; bu servisler açılmadan önce gerekir.
 - Eski APK/exe'ler git geçmişinde kaldığı için depo her sürümde büyür. Geçmişi temizlemek sahibinin kararıdır.
 
@@ -51,6 +50,7 @@ APK her sürümde aynı anahtarlarla imzalanmalıdır (0.8.21'den beri v3 anahta
 
 En yeni kayıt en üstte.
 
+- **2026-12-30** · 0.9.2 Windows exe'si eklendi (sahibinin bilgisayarındaki otomatik derleme); APK kaydı değişmedi.
 - **2026-12-30** · Devir belgesi ve yapay zekâ talimatları eklendi. Yayın dosyalarına dokunulmadı.
 - **2026-12-29** · 0.9.2 Android yayınlandı.
 
