@@ -3,6 +3,7 @@
 En son sürüm: **0.9.3** · ViRTuS
 
 - [GuneBakan-v0.9.3.apk](GuneBakan-v0.9.3.apk) (39.1 MB)
+- [GuneBakan-v0.9.3.exe](GuneBakan-v0.9.3.exe) (57.8 MB)
 
 Uygulama yeni sürümü buradan kendisi bulur ve kurar (Ayarlar → Hakkında → Güncellemeyi denetle).
 
