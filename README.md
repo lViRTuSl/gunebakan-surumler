@@ -1,12 +1,12 @@
 # GüneBakan sürümleri
 
-En son sürüm: **0.9.2** · ViRTuS
+En son sürüm: **0.9.3** · ViRTuS
 
-- [GuneBakan-v0.9.2.apk](GuneBakan-v0.9.2.apk) (40.1 MB)
-- [GuneBakan-v0.9.2.exe](GuneBakan-v0.9.2.exe) (57.8 MB)
+- [GuneBakan-v0.9.3.apk](GuneBakan-v0.9.3.apk) (39.1 MB)
 
 Uygulama yeni sürümü buradan kendisi bulur ve kurar (Ayarlar → Hakkında → Güncellemeyi denetle).
 
 ## Bu sürümdeki yenilikler
 
-- Tuya'nın ileri düzey ayarları **Akıllı ev** bölümünün altına taşındı; mevcut Tuya ayarlarınız ve kurallarınız aynen çalışır.
+- Evin tüketimi artık tek bir rakam: akü boşalırken kutusunda watt yerine amper yazar.
+- Şebeke kesintisinde akünün ne kadar yeteceği, ekrandaki tüketim ve inverterin kendi harcaması üzerinden hesaplanır.
