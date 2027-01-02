@@ -1,16 +1,10 @@
 {
-  "version": "0.9.3",
-  "notes": "- Evin tüketimi artık tek bir rakam: akü boşalırken kutusunda watt yerine amper yazar.\n- Şebeke kesintisinde akünün ne kadar yeteceği, ekrandaki tüketim ve inverterin kendi harcaması üzerinden hesaplanır.",
+  "version": "0.9.4",
+  "notes": "- **Kurallar** ekranında her kuralın yanında bir durum kutucuğu var: yeşil işlemde, kırmızı komutu gitmedi, gri şartını bekliyor ya da kapalı. Yanında nedeni kısaca yazar.\n- Kuralların altındaki **Kural günlüğü** hangi kuralın ne zaman çalıştığını, çalışmadıysa neyi beklediğini ya da hangi hatayı aldığını gösterir. İsterseniz yalnızca hatalar listelenir.\n- **Akıllı ev** ekranında bağlantılar yeşil ya da kırmızı görünür; sorun varsa nedeni ve son başarılı bağlantı saati yazar.\n- Bir kuralın komutu yeniden denendiği halde gitmezse telefonunuza ya da bilgisayarınıza bildirim gelir.\n- Cevap gelmeyen sahne, betik, IFTTT ve webhook komutları ikinci kez gönderilmez; aynı iş iki kez yapılmaz.",
   "apk": {
-    "name": "GuneBakan-v0.9.3.apk",
-    "size": 39059387,
-    "sha256": "cf9224fa7b0e1aafddbcb3b7502ee430ac48baa45bd4f2e60279571a4577b2f8",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.3.apk"
-  },
-  "exe": {
-    "name": "GuneBakan-v0.9.3.exe",
-    "size": 57803706,
-    "sha256": "951483e56df72303b2cfa32951ff43a586c71a716107cc9d05e5e9ffb6b9b617",
-    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.3.exe"
+    "name": "GuneBakan-v0.9.4.apk",
+    "size": 39088059,
+    "sha256": "1ae3d0bbd1b8ee328fd61b3409a96228633fadd734bde942fcf7ce943e0699aa",
+    "url": "https://raw.githubusercontent.com/lViRTuSl/gunebakan-surumler/main/GuneBakan-v0.9.4.apk"
   }
 }

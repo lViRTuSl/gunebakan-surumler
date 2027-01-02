@@ -1,13 +1,15 @@
 # GüneBakan sürümleri
 
-En son sürüm: **0.9.3** · ViRTuS
+En son sürüm: **0.9.4** · ViRTuS
 
-- [GuneBakan-v0.9.3.apk](GuneBakan-v0.9.3.apk) (39.1 MB)
-- [GuneBakan-v0.9.3.exe](GuneBakan-v0.9.3.exe) (57.8 MB)
+- [GuneBakan-v0.9.4.apk](GuneBakan-v0.9.4.apk) (39.1 MB)
 
 Uygulama yeni sürümü buradan kendisi bulur ve kurar (Ayarlar → Hakkında → Güncellemeyi denetle).
 
 ## Bu sürümdeki yenilikler
 
-- Evin tüketimi artık tek bir rakam: akü boşalırken kutusunda watt yerine amper yazar.
-- Şebeke kesintisinde akünün ne kadar yeteceği, ekrandaki tüketim ve inverterin kendi harcaması üzerinden hesaplanır.
+- **Kurallar** ekranında her kuralın yanında bir durum kutucuğu var: yeşil işlemde, kırmızı komutu gitmedi, gri şartını bekliyor ya da kapalı. Yanında nedeni kısaca yazar.
+- Kuralların altındaki **Kural günlüğü** hangi kuralın ne zaman çalıştığını, çalışmadıysa neyi beklediğini ya da hangi hatayı aldığını gösterir. İsterseniz yalnızca hatalar listelenir.
+- **Akıllı ev** ekranında bağlantılar yeşil ya da kırmızı görünür; sorun varsa nedeni ve son başarılı bağlantı saati yazar.
+- Bir kuralın komutu yeniden denendiği halde gitmezse telefonunuza ya da bilgisayarınıza bildirim gelir.
+- Cevap gelmeyen sahne, betik, IFTTT ve webhook komutları ikinci kez gönderilmez; aynı iş iki kez yapılmaz.
