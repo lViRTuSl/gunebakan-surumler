@@ -1,6 +1,6 @@
 # GüneBakan sürümleri: devir teslim belgesi
 
-Son güncelleme: 2027-01-01 · Yayıncı: ViRTuS · Yapay zekâ talimatları: `AGENTS.md`
+Son güncelleme: 2027-01-02 · Yayıncı: ViRTuS · Yapay zekâ talimatları: `AGENTS.md`
 
 ## 1. Amaç ve kapsam
 
@@ -12,9 +12,9 @@ Kurulu uygulamalar açılıştan yaklaşık 20 saniye sonra ve günde bir kez bu
 
 | Dosya | Sürüm / not |
 | --- | --- |
-| `latest.json` | 0.9.3, `apk` ve `exe` kayıtları var |
-| `GuneBakan-v0.9.3.apk` | Android, yayında |
-| `GuneBakan-v0.9.3.exe` | Windows, yayında |
+| `latest.json` | 0.9.4, `apk` ve `exe` kayıtları var |
+| `GuneBakan-v0.9.4.apk` | Android, yayında |
+| `GuneBakan-v0.9.4.exe` | Windows, yayında |
 | `README.md` | Yayın betiği üretir, elle yazılmaz |
 | `GIZLILIK.md` | Gizlilik politikası (Türkçe + İngilizce), yürürlük 2026-12-02 |
 
@@ -50,6 +50,7 @@ APK her sürümde aynı anahtarlarla imzalanmalıdır (0.8.21'den beri v3 anahta
 
 En yeni kayıt en üstte.
 
+- **2027-01-02** · 0.9.4 Android ve Windows yayınlandı (kural durumu, kural günlüğü, bağlantı durumu); aynı otomatik derlemeden. İki dosyanın SHA-256 özeti `latest.json` ile karşılaştırıldı, tutuyor.
 - **2027-01-01** · 0.9.3 Android ve Windows yayınlandı; ikisi de sahibinin bilgisayarındaki otomatik derlemeden. Yayındaki iki dosyanın SHA-256 özeti `latest.json` ile karşılaştırıldı, tutuyor.
 - **2026-12-30** · 0.9.2 Windows exe'si eklendi (sahibinin bilgisayarındaki otomatik derleme); APK kaydı değişmedi.
 - **2026-12-30** · Devir belgesi ve yapay zekâ talimatları eklendi. Yayın dosyalarına dokunulmadı.
